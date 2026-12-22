@@ -76,12 +76,17 @@ The following steps were completed:
 
 ## Power BI Dashboard
 
-The interactive dashboard contains two pages:
+The interactive dashboard consists of two pages designed to provide insights into supermarket sales performance and customer behaviour.
 
-- **Sales Overview:** KPIs, sales by city, sales by product line, monthly sales trends and sales by customer type.
-- **Customer Insights:** Payment methods, sales by gender, average customer ratings, sales versus customer ratings and quantity sold by product line.
+### 1. Sales Overview
 
-The dashboard includes interactive slicers for exploring the data by city, product line, customer type, gender and payment method.
+![Sales Overview Dashboard](images/sales-overview.png)
+
+### 2. Customer Insights
+
+![Customer Insights Dashboard](images/customer-insights.png)
+
+The dashboard includes interactive slicers for exploring results by city, product line, customer type, gender and payment method.
 
 ## Business Recommendations
 
